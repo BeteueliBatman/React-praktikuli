@@ -1,0 +1,35 @@
+.page-title {
+  font-size: 20px;
+  font-weight: 300;
+  color: #fff;
+  margin: 0 0 24px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .page-title {
+    font-size: 32px;
+    margin-bottom: 32px;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .page-title {
+    font-size: 32px;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px 24px;
+  }
+}

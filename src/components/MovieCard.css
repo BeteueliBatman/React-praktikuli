@@ -1,0 +1,69 @@
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.movie-img-wrap {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.movie-img-wrap img {
+  width: 100%;
+  display: block;
+  aspect-ratio: 164 / 100;
+  object-fit: cover;
+}
+
+.bookmark-btn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(16, 20, 30, 0.5);
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bookmark-btn:hover {
+  background: #fff;
+  color: #10141e;
+}
+
+.bookmark-btn.saved {
+  background: #fff;
+  color: #10141e;
+}
+
+.movie-meta {
+  font-size: 13px;
+  color: #5a698f;
+  margin: 0;
+}
+
+.movie-info h3 {
+  margin: 4px 0 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+}
+
+@media (min-width: 768px) {
+  .movie-info h3 {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .movie-img-wrap img {
+    aspect-ratio: 282 / 174;
+  }
+}

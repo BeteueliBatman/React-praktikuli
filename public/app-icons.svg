@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="logo" viewBox="0 0 32 32">
+    <rect width="32" height="32" rx="8" fill="#FC4747"/>
+    <path fill="#fff" d="M8 10h16v2H8zm0 5h16v2H8zm0 5h10v2H8z"/>
+  </symbol>
+  <symbol id="home" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M2 2h7v7H2V2zm9 0h7v7h-7V2zM2 11h7v7H2v-7zm9 0h7v7h-7v-7z"/>
+  </symbol>
+  <symbol id="movies" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M2 4h16v12H2V4zm2 2v8h12V6H4zm2 2h2v4H6V8zm4 0h2v4h-2V8z"/>
+  </symbol>
+  <symbol id="tv" viewBox="0 0 20 20">
+    <path fill="currentColor" d="M2 4h16v10H2V4zm2 2v6h12V6H4zm5 10h4v2H9v-2z"/>
+  </symbol>
+  <symbol id="bookmark" viewBox="0 0 12 14">
+    <path fill="currentColor" d="M0 0h12v14L6 10 0 14V0z"/>
+  </symbol>
+  <symbol id="search" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M10 2a8 8 0 105.293 14.293l4.707 4.707 1.414-1.414-4.707-4.707A8 8 0 0010 2zm0 2a6 6 0 110 12 6 6 0 010-12z"/>
+  </symbol>
+  <symbol id="film" viewBox="0 0 12 12">
+    <path fill="currentColor" d="M0 0h12v12H0V0zm2 2v2h2V2H2zm6 0v2h2V2H8zM2 6v2h2V6H2zm6 0v2h2V6H8z"/>
+  </symbol>
+  <symbol id="tv-small" viewBox="0 0 12 12">
+    <path fill="currentColor" d="M0 1h12v8H0V1zm2 2v4h8V3H2zm3 8h2v1H5v-1z"/>
+  </symbol>
+</svg>
